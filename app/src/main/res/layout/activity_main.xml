@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_main"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="22dp">
+
+        <!-- Заголовок -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="92dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="68dp"
+                android:layout_height="68dp"
+                android:src="@drawable/ic_graduation"
+                android:contentDescription="Логотип" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="Изучение слов"
+                android:textColor="#F5F7FC"
+                android:textSize="27sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- Карточка и три кнопки -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="350dp"
+            android:layout_marginTop="18dp"
+            android:orientation="horizontal">
+
+            <!-- Карточка слова -->
+
+            <LinearLayout
+                android:id="@+id/card"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/bg_card"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:id="@+id/wordText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="Apple"
+                    android:textColor="#F7F8FC"
+                    android:textSize="42sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/feedbackText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="22dp"
+                    android:gravity="center"
+                    android:textColor="#FFFFFF"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <!-- Боковые кнопки -->
+
+            <LinearLayout
+                android:layout_width="88dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="10dp"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <!-- Словарь -->
+
+                <LinearLayout
+                    android:id="@+id/dictionaryButton"
+                    style="@style/MenuItem">
+
+                    <ImageView
+                        style="@style/MenuIcon"
+                        android:src="@drawable/ic_book"
+                        android:contentDescription="Словарь" />
+
+                    <TextView
+                        style="@style/MenuText"
+                        android:text="словарь" />
+
+                </LinearLayout>
+
+                <!-- Профиль -->
+
+                <LinearLayout
+                    android:id="@+id/profileButton"
+                    style="@style/MenuItem">
+
+                    <ImageView
+                        style="@style/MenuIcon"
+                        android:src="@drawable/ic_profile"
+                        android:contentDescription="Профиль" />
+
+                    <TextView
+                        style="@style/MenuText"
+                        android:text="профиль" />
+
+                </LinearLayout>
+
+                <!-- Настройки -->
+
+                <LinearLayout
+                    android:id="@+id/settingsButton"
+                    style="@style/MenuItem">
+
+                    <ImageView
+                        style="@style/MenuIcon"
+                        android:src="@drawable/ic_settings"
+                        android:contentDescription="Настройки" />
+
+                    <TextView
+                        style="@style/MenuText"
+                        android:text="настройки" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Поле ввода перевода -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="76dp"
+            android:layout_marginTop="35dp"
+            android:background="@drawable/bg_input"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="20dp"
+            android:paddingEnd="16dp">
+
+            <ImageView
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:src="@drawable/ic_edit"
+                android:contentDescription="Ввод" />
+
+            <EditText
+                android:id="@+id/answerInput"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_marginStart="18dp"
+                android:background="@android:color/transparent"
+                android:hint="Введите перевод слова..."
+                android:inputType="textCapSentences"
+                android:singleLine="true"
+                android:textColor="#F5F7FC"
+                android:textColorHint="#8295B0"
+                android:textSize="19sp"
+                android:padding="0dp"
+                android:imeOptions="actionDone" />
+
+        </LinearLayout>
+
+        <!-- Кнопка проверки -->
+
+        <Button
+            android:id="@+id/checkButton"
+            android:layout_width="match_parent"
+            android:layout_height="68dp"
+            android:layout_marginTop="28dp"
+            android:background="@drawable/bg_button"
+            android:backgroundTint="@null"
+            android:stateListAnimator="@null"
+            android:drawableStart="@drawable/ic_check"
+            android:drawablePadding="15dp"
+            android:gravity="center"
+            android:text="Проверить"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="23sp"
+            android:textStyle="bold" />
+
+        <!-- Следующее слово -->
+
+        <Button
+            android:id="@+id/nextButton"
+            android:layout_width="match_parent"
+            android:layout_height="68dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_input"
+            android:backgroundTint="@null"
+            android:stateListAnimator="@null"
+            android:drawableStart="@drawable/ic_arrow_right"
+            android:drawablePadding="15dp"
+            android:gravity="center"
+            android:text="Следующее слово"
+            android:textAllCaps="false"
+            android:textColor="#F5F7FC"
+            android:textSize="21sp"
+            android:textStyle="bold" />
+
+        <!-- Язык и уровень -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="75dp"
+            android:layout_marginTop="75dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="92dp"
+                android:layout_height="60dp"
+                android:background="@drawable/bg_input"
+                android:gravity="center"
+                android:text="🇬🇧"
+                android:textSize="43sp" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:layout_width="92dp"
+                android:layout_height="60dp"
+                android:background="@drawable/bg_input"
+                android:gravity="center"
+                android:text="A1"
+                android:textColor="#20B5F5"
+                android:textSize="36sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

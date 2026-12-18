@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0B1A22"
+    android:padding="20dp">
+
+    <!-- Верхняя панель -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <ImageButton
+            android:id="@+id/backButton"
+            android:layout_width="50dp"
+            android:layout_height="55dp"
+            android:src="@drawable/arrow_left"
+            android:scaleType="fitCenter"
+            android:padding="4dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="Назад"/>
+
+
+
+        <TextView
+            android:id="@+id/languageFlag"
+            android:layout_width="55dp"
+            android:layout_height="50dp"
+            android:gravity="center"
+            android:text="🇬🇧"
+            android:textSize="30sp"
+            android:background="@drawable/bg_input"/>
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1"/>
+
+        <TextView
+            android:id="@+id/levelText"
+            android:layout_width="65dp"
+            android:layout_height="50dp"
+            android:gravity="center"
+            android:text="A1"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#20A9EA"
+            android:background="@drawable/bg_input"/>
+
+    </LinearLayout>
+
+    <!-- Заголовок -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:layout_marginBottom="20dp"
+        android:text="Мой словарь"
+        android:textColor="#FFFFFF"
+        android:textSize="29sp"
+        android:textStyle="bold"/>
+
+    <!-- Список слов -->
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/wordsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+    </ScrollView>
+
+</LinearLayout>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_main"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Заголовок -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/settingsBackButton"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_input"
+                android:src="@drawable/arrow_left"
+                android:contentDescription="Назад"
+                android:padding="12dp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="16dp"
+                android:text="Настройки"
+                android:textColor="#F5F7FC"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- Уровень -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Уровень английского"
+                android:textColor="#F5F7FC"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/settingsLevel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="A1 — Начальный"
+                android:textColor="#20B5F5"
+                android:textSize="18sp" />
+
+        </LinearLayout>
+
+        <!-- Анимация -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <Switch
+                android:id="@+id/animationSwitch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Анимация карточек"
+                android:textColor="#F5F7FC"
+                android:textSize="19sp"
+                android:checked="true"
+                android:buttonTint="#20B5F5" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Переворот карточки после проверки ответа"
+                android:textColor="#9AAEBF"
+                android:textSize="15sp" />
+
+        </LinearLayout>
+
+        <!-- Сброс прогресса -->
+
+        <TextView
+            android:id="@+id/resetProgressButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_card"
+            android:padding="20dp"
+            android:gravity="center_vertical"
+            android:minHeight="64dp"
+            android:text="Сбросить прогресс"
+            android:textColor="#FF8282"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:focusable="true" />
+
+        <!-- О приложении -->
+
+        <TextView
+            android:id="@+id/aboutButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_card"
+            android:padding="20dp"
+            android:gravity="center_vertical"
+            android:minHeight="64dp"
+            android:text="О приложении"
+            android:textColor="#F5F7FC"
+            android:textSize="19sp"
+            android:focusable="true" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:gravity="center"
+            android:text="Word Trainer 1.0"
+            android:textColor="#8295B0"
+            android:textSize="15sp" />
+
+    </LinearLayout>
+
+</ScrollView>
